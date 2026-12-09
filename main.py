@@ -109,13 +109,15 @@ class LostFoundSystem:
                 print("Cancelled.")
 
     def view_by_status(self, status):
-        found = False
+        count = 0
         for item in self.items:
             if item.status == status:
                 item.display()
-                found = True
-        if not found:
+                count +=1
+        if count == 0:
             print(f"No {status.lower()} items.")
+        else:
+            print(f"Total {status} items: {count}")
 
     def start(self):
         while True:
