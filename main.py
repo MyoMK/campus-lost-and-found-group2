@@ -105,6 +105,11 @@ class LostFoundSystem:
                 if item.claim(collector):
                     self.save_items()
                     print("Item claimed; collector saved.")
+                    print(f"---COLLECTION RECEIPT---")
+                    print(f"Item ID: {item.item_id}")
+                    print(f"Item Name: {item.name}")
+                    print(f"Collected by: {item.collected_by}")
+                    print(f"Status: {item.status}\n-------------------------")
             else:
                 print("Cancelled.")
 

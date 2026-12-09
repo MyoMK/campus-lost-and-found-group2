@@ -1,2 +1,2 @@
-F001|Black Umbrella|Library Entrance|Small black umbrella|Unclaimed|-
+F001|Black Umbrella|Library Entrance|Small black umbrella|Claimed|
 F002|Student ID Card|Canteen|Blue card holder|Claimed|Aung Min
