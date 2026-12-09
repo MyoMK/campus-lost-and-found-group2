@@ -9,3 +9,7 @@ this is for ict student sample project
 -Code Change: Updated LostFoundSystem.view_by_status() with a `count`
 variable to track and display the number of matching items.
 -How it works: Loops through `self.items`, increments `count` whenever `item.status == status`, and prints `Total <Status> items: <count>`.
+
+### Student C Update & Code Explanation 
+- **Code Change:** Updated "LostFoundSystem.claim_item()" to print a formatted collection receipt immediately after "self.save_items()". 
+- **How it works:** Calls "item.claim(collector)" to update status to "Claimed", saves to "found_items.txt", and displays confirmation details ("item_id", "name", "collected_by", "status"). 
