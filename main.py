@@ -81,6 +81,7 @@ class LostFoundSystem:
             print("No items found.")
         for item in self.items:
             item.display()
+        print(f"Total Found Items: {len(self.items)}")
 
     def search_items(self):
         query = self.ask_text("Enter item ID or part of item name: ").lower()
